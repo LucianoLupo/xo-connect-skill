@@ -395,4 +395,4 @@ XOConnect.disconnect();
 
 ## Resources
 
-Docs: https://xo-connect.xolabs.io/ | npm: https://www.npmjs.com/package/xo-connect | Source: https://bitbucket.org/mellowwallet/xo-connect | ethers v5: https://docs.ethers.org/v5/
+Docs: https://xo-connect.xolabs.io/ | npm: https://www.npmjs.com/package/xo-connect | Source: https://github.com/latamxo/xo-connect | ethers v5: https://docs.ethers.org/v5/
